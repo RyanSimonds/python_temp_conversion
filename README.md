@@ -10,7 +10,14 @@ An interactive Python program that converts temperatures between Celsius and Fah
 - Runs entirely in the terminal
 
 ## To Run
-1. Ensure Python 3 is installed on your system.
-2. Clone the repository:
-   ```bash
-   git clone https://github.com/YOUR_USERNAME/temperature-conversion.git
+1. Ensure **Python 3.10+** is installed on your system.  
+2. Clone the repository:  
+   ```
+   git clone https://github.com/RyanSimonds/temperature_converter.git
+   cd temperature_converter
+   ```
+3. Run the program:  
+   ```
+   python main.py
+   ```
+4. Follow the on-screen prompts to convert temperatures between Celsius, Fahrenheit, and Kelvin.
